@@ -51,11 +51,11 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
       Promise.all(list.map(probe)).then(function(res){
         var ok=res.filter(function(x){return x.ok;});
         ok.sort(function(a,b){return a.ms-b.ms;});
-        if(ok.length){
-          location.replace(ok[0].url);
-        }else{
-          fail('线路暂不可用');
-        }
+        if(!ok.length){fail('线路暂不可用');return;}
+        // 优先进入视频通道所在隧道，保证画面/输入走主用节点；探不通再按最快兜底
+        var pref=(d.channels&&d.channels.video)||null;
+        var hit=pref?ok.find(function(x){return x.url===pref}):null;
+        location.replace(hit?hit.url:ok[0].url);
       });
     })
     .catch(function(){fail('连接失败');});
