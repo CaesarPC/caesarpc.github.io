@@ -670,5 +670,13 @@
   "page": "CaesarBase主站",
   "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.78 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
   "ref": ""
+ },
+ {
+  "id": 1796376662698,
+  "ts": 1796376662698,
+  "time": "2026-12-04 17:31",
+  "page": "index.html",
+  "ua": "Mozilla/5.0 (Linux; Android 12; HarmonyOS; PAL-AL00; HMSCore 6.16.4.372) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.79 HuaweiBrowser/17.9.2.301 Mobile Safari/537.36",
+  "ref": ""
  }
 ]
