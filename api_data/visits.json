@@ -702,5 +702,13 @@
   "page": "CaesarBase主站",
   "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
   "ref": ""
+ },
+ {
+  "id": 1796981696370,
+  "ts": 1796981696370,
+  "time": "2026-12-11 01:34",
+  "page": "index.html",
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 WaybackMachineLabs-NewWeb/0.1 (Internet Archive; +https://wayback-labs.sf.archive.org/new-web/)",
+  "ref": ""
  }
 ]
