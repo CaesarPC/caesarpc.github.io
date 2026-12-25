@@ -38,5 +38,13 @@
   "page": "admin.html",
   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.14 Safari/605.1.15",
   "ref": "https://caesarpc.github.io/cr/index.html"
+ },
+ {
+  "id": 1798225465517,
+  "ts": 1798225465517,
+  "time": "2026-12-26 03:04",
+  "page": "index.html",
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+  "ref": ""
  }
 ]
